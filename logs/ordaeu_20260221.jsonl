@@ -1,0 +1,446 @@
+{"ts": "2026-02-21T02:10:57.570019", "event": "warning", "msg": "RAG init skipped: Error updating collection: Database error: error returned from database: (code: 1032) attempt to write a readonly database"}
+{"ts": "2026-02-21T02:11:32.048749", "event": "turn_start", "input": "Hello"}
+{"ts": "2026-02-21T02:11:35.108824", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 1.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:11:35.109114", "event": "turn_end", "length": 152, "ms": 4336}
+{"ts": "2026-02-21T02:12:03.048741", "event": "turn_start", "input": "I want to register"}
+{"ts": "2026-02-21T02:12:03.049616", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:12:03.050182", "event": "turn_end", "length": 46, "ms": 1}
+{"ts": "2026-02-21T02:12:07.097550", "event": "turn_start", "input": "Nasiru"}
+{"ts": "2026-02-21T02:12:07.098388", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:12:07.098600", "event": "turn_end", "length": 23, "ms": 1}
+{"ts": "2026-02-21T02:12:10.460061", "event": "turn_start", "input": "Iliya"}
+{"ts": "2026-02-21T02:12:10.460540", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:12:10.460956", "event": "turn_end", "length": 16, "ms": 1}
+{"ts": "2026-02-21T02:12:15.270096", "event": "turn_start", "input": "32"}
+{"ts": "2026-02-21T02:12:15.270812", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:12:15.271069", "event": "turn_end", "length": 33, "ms": 1}
+{"ts": "2026-02-21T02:12:22.492767", "event": "turn_start", "input": "800"}
+{"ts": "2026-02-21T02:12:22.493363", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:12:22.493498", "event": "turn_end", "length": 45, "ms": 1}
+{"ts": "2026-02-21T02:12:34.148229", "event": "turn_start", "input": "600"}
+{"ts": "2026-02-21T02:12:34.148853", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:12:34.149116", "event": "turn_end", "length": 56, "ms": 1}
+{"ts": "2026-02-21T02:12:41.129771", "event": "turn_start", "input": "1200"}
+{"ts": "2026-02-21T02:12:41.130504", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:12:41.130890", "event": "turn_end", "length": 66, "ms": 1}
+{"ts": "2026-02-21T02:13:04.825501", "event": "turn_start", "input": "Pay off debt"}
+{"ts": "2026-02-21T02:13:04.857516", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 1.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:13:04.858418", "event": "turn_end", "length": 104, "ms": 33}
+{"ts": "2026-02-21T02:16:44.147730", "event": "warning", "msg": "RAG init skipped: Error updating collection: Database error: error returned from database: (code: 1032) attempt to write a readonly database"}
+{"ts": "2026-02-21T02:16:44.150385", "event": "turn_start", "input": "register"}
+{"ts": "2026-02-21T02:16:44.151363", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:16:44.151579", "event": "turn_end", "length": 46, "ms": 1}
+{"ts": "2026-02-21T02:16:44.151647", "event": "turn_start", "input": "Alex"}
+{"ts": "2026-02-21T02:16:44.151848", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:16:44.151972", "event": "turn_end", "length": 23, "ms": 0}
+{"ts": "2026-02-21T02:16:44.152028", "event": "turn_start", "input": "Johnson"}
+{"ts": "2026-02-21T02:16:44.152152", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:16:44.152222", "event": "turn_end", "length": 16, "ms": 0}
+{"ts": "2026-02-21T02:16:44.152268", "event": "turn_start", "input": "25"}
+{"ts": "2026-02-21T02:16:44.152371", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:16:44.152429", "event": "turn_end", "length": 33, "ms": 0}
+{"ts": "2026-02-21T02:16:44.152464", "event": "turn_start", "input": "60000"}
+{"ts": "2026-02-21T02:16:44.152557", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:16:44.152609", "event": "turn_end", "length": 45, "ms": 0}
+{"ts": "2026-02-21T02:16:44.152644", "event": "turn_start", "input": "3000"}
+{"ts": "2026-02-21T02:16:44.152735", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:16:44.152833", "event": "turn_end", "length": 56, "ms": 0}
+{"ts": "2026-02-21T02:16:44.152887", "event": "turn_start", "input": "15000"}
+{"ts": "2026-02-21T02:16:44.152990", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:16:44.153044", "event": "turn_end", "length": 66, "ms": 0}
+{"ts": "2026-02-21T02:16:44.153085", "event": "turn_start", "input": "save $5000 in one year, pay off student loans"}
+{"ts": "2026-02-21T02:16:44.182207", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 1.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:16:44.182746", "event": "turn_end", "length": 102, "ms": 30}
+{"ts": "2026-02-21T02:18:33.831692", "event": "warning", "msg": "RAG init skipped: Error updating collection: Database error: error returned from database: (code: 1032) attempt to write a readonly database"}
+{"ts": "2026-02-21T02:18:33.836555", "event": "turn_start", "input": "register"}
+{"ts": "2026-02-21T02:18:33.837263", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:18:33.837491", "event": "turn_end", "length": 46, "ms": 1}
+{"ts": "2026-02-21T02:18:33.837564", "event": "turn_start", "input": "Alex"}
+{"ts": "2026-02-21T02:18:33.837715", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:18:33.837789", "event": "turn_end", "length": 23, "ms": 0}
+{"ts": "2026-02-21T02:18:33.837840", "event": "turn_start", "input": "Johnson"}
+{"ts": "2026-02-21T02:18:33.837979", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:18:33.838125", "event": "turn_end", "length": 16, "ms": 0}
+{"ts": "2026-02-21T02:18:33.838186", "event": "turn_start", "input": "25"}
+{"ts": "2026-02-21T02:18:33.838314", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:18:33.838380", "event": "turn_end", "length": 33, "ms": 0}
+{"ts": "2026-02-21T02:18:33.838450", "event": "turn_start", "input": "60000"}
+{"ts": "2026-02-21T02:18:33.838554", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:18:33.838609", "event": "turn_end", "length": 45, "ms": 0}
+{"ts": "2026-02-21T02:18:33.838642", "event": "turn_start", "input": "3000"}
+{"ts": "2026-02-21T02:18:33.838730", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:18:33.838781", "event": "turn_end", "length": 56, "ms": 0}
+{"ts": "2026-02-21T02:18:33.838813", "event": "turn_start", "input": "15000"}
+{"ts": "2026-02-21T02:18:33.838899", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:18:33.838946", "event": "turn_end", "length": 66, "ms": 0}
+{"ts": "2026-02-21T02:18:33.838977", "event": "turn_start", "input": "save $5000 in one year, pay off student loans"}
+{"ts": "2026-02-21T02:18:33.892741", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 1.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:18:33.893096", "event": "turn_end", "length": 102, "ms": 54}
+{"ts": "2026-02-21T02:20:21.249521", "event": "warning", "msg": "RAG init skipped: Error updating collection: Database error: error returned from database: (code: 1032) attempt to write a readonly database"}
+{"ts": "2026-02-21T02:20:21.251393", "event": "turn_start", "input": "register"}
+{"ts": "2026-02-21T02:20:21.264769", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:20:21.265048", "event": "turn_end", "length": 46, "ms": 14}
+{"ts": "2026-02-21T02:20:21.265138", "event": "turn_start", "input": "Alex"}
+{"ts": "2026-02-21T02:20:21.265290", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:20:21.265377", "event": "turn_end", "length": 23, "ms": 0}
+{"ts": "2026-02-21T02:20:21.265419", "event": "turn_start", "input": "Johnson"}
+{"ts": "2026-02-21T02:20:21.265496", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:20:21.265541", "event": "turn_end", "length": 16, "ms": 0}
+{"ts": "2026-02-21T02:20:21.265570", "event": "turn_start", "input": "25"}
+{"ts": "2026-02-21T02:20:21.265638", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:20:21.265679", "event": "turn_end", "length": 33, "ms": 0}
+{"ts": "2026-02-21T02:20:21.265706", "event": "turn_start", "input": "60000"}
+{"ts": "2026-02-21T02:20:21.265770", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:20:21.265835", "event": "turn_end", "length": 45, "ms": 0}
+{"ts": "2026-02-21T02:20:21.265873", "event": "turn_start", "input": "3000"}
+{"ts": "2026-02-21T02:20:21.265945", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:20:21.265986", "event": "turn_end", "length": 56, "ms": 0}
+{"ts": "2026-02-21T02:20:21.266013", "event": "turn_start", "input": "15000"}
+{"ts": "2026-02-21T02:20:21.266112", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:20:21.266415", "event": "turn_end", "length": 66, "ms": 0}
+{"ts": "2026-02-21T02:20:21.266477", "event": "turn_start", "input": "save $5000 in one year, pay off student loans"}
+{"ts": "2026-02-21T02:20:21.296471", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 1.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:20:21.296765", "event": "turn_end", "length": 102, "ms": 30}
+{"ts": "2026-02-21T02:22:04.862133", "event": "warning", "msg": "RAG init skipped: Error updating collection: Database error: error returned from database: (code: 1032) attempt to write a readonly database"}
+{"ts": "2026-02-21T02:22:04.864285", "event": "turn_start", "input": "register"}
+{"ts": "2026-02-21T02:22:04.864667", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:22:04.864856", "event": "turn_end", "length": 46, "ms": 1}
+{"ts": "2026-02-21T02:22:04.864896", "event": "turn_start", "input": "Alex"}
+{"ts": "2026-02-21T02:22:04.865025", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:22:04.865074", "event": "turn_end", "length": 23, "ms": 0}
+{"ts": "2026-02-21T02:22:04.865101", "event": "turn_start", "input": "Johnson"}
+{"ts": "2026-02-21T02:22:04.865168", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:22:04.865207", "event": "turn_end", "length": 16, "ms": 0}
+{"ts": "2026-02-21T02:22:04.865230", "event": "turn_start", "input": "25"}
+{"ts": "2026-02-21T02:22:04.865290", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:22:04.865346", "event": "turn_end", "length": 33, "ms": 0}
+{"ts": "2026-02-21T02:22:04.865417", "event": "turn_start", "input": "60000"}
+{"ts": "2026-02-21T02:22:04.865483", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:22:04.865526", "event": "turn_end", "length": 45, "ms": 0}
+{"ts": "2026-02-21T02:22:04.865544", "event": "turn_start", "input": "3000"}
+{"ts": "2026-02-21T02:22:04.865591", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:22:04.865620", "event": "turn_end", "length": 56, "ms": 0}
+{"ts": "2026-02-21T02:22:04.865638", "event": "turn_start", "input": "15000"}
+{"ts": "2026-02-21T02:22:04.865689", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:22:04.865789", "event": "turn_end", "length": 66, "ms": 0}
+{"ts": "2026-02-21T02:22:04.865821", "event": "turn_start", "input": "save $5000 in one year, pay off student loans"}
+{"ts": "2026-02-21T02:22:04.892088", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 1.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:22:04.892768", "event": "turn_end", "length": 102, "ms": 27}
+{"ts": "2026-02-21T02:23:53.347741", "event": "warning", "msg": "RAG init skipped: Error updating collection: Database error: error returned from database: (code: 1032) attempt to write a readonly database"}
+{"ts": "2026-02-21T02:23:53.350574", "event": "turn_start", "input": "register"}
+{"ts": "2026-02-21T02:23:53.351586", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:23:53.351789", "event": "turn_end", "length": 46, "ms": 1}
+{"ts": "2026-02-21T02:23:53.351825", "event": "turn_start", "input": "Alex"}
+{"ts": "2026-02-21T02:23:53.351899", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:23:53.351935", "event": "turn_end", "length": 23, "ms": 0}
+{"ts": "2026-02-21T02:23:53.351953", "event": "turn_start", "input": "Johnson"}
+{"ts": "2026-02-21T02:23:53.352013", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:23:53.352120", "event": "turn_end", "length": 16, "ms": 0}
+{"ts": "2026-02-21T02:23:53.352148", "event": "turn_start", "input": "25"}
+{"ts": "2026-02-21T02:23:53.352216", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:23:53.352247", "event": "turn_end", "length": 33, "ms": 0}
+{"ts": "2026-02-21T02:23:53.352264", "event": "turn_start", "input": "60000"}
+{"ts": "2026-02-21T02:23:53.352314", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:23:53.352359", "event": "turn_end", "length": 45, "ms": 0}
+{"ts": "2026-02-21T02:23:53.352463", "event": "turn_start", "input": "3000"}
+{"ts": "2026-02-21T02:23:53.352536", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:23:53.352570", "event": "turn_end", "length": 56, "ms": 0}
+{"ts": "2026-02-21T02:23:53.352592", "event": "turn_start", "input": "15000"}
+{"ts": "2026-02-21T02:23:53.352643", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:23:53.352670", "event": "turn_end", "length": 66, "ms": 0}
+{"ts": "2026-02-21T02:23:53.352687", "event": "turn_start", "input": "save $5000 in one year, pay off student loans"}
+{"ts": "2026-02-21T02:23:53.381019", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 1.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:23:53.381936", "event": "turn_end", "length": 102, "ms": 29}
+{"ts": "2026-02-21T02:25:39.566843", "event": "warning", "msg": "RAG init skipped: Error updating collection: Database error: error returned from database: (code: 1032) attempt to write a readonly database"}
+{"ts": "2026-02-21T02:25:39.600579", "event": "turn_start", "input": "I want to buy a $2,000 laptop right now"}
+{"ts": "2026-02-21T02:25:39.613575", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:25:39.613833", "event": "turn_end", "length": 51, "ms": 13}
+{"ts": "2026-02-21T02:27:26.365876", "event": "warning", "msg": "RAG init skipped: Error updating collection: Database error: error returned from database: (code: 1032) attempt to write a readonly database"}
+{"ts": "2026-02-21T02:27:26.402152", "event": "turn_start", "input": "I want to buy a $2,000 laptop right now"}
+{"ts": "2026-02-21T02:27:26.416114", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:27:26.416317", "event": "turn_end", "length": 51, "ms": 14}
+{"ts": "2026-02-21T02:29:11.003241", "event": "warning", "msg": "RAG init skipped: Error updating collection: Database error: error returned from database: (code: 1032) attempt to write a readonly database"}
+{"ts": "2026-02-21T02:29:11.044513", "event": "turn_start", "input": "I want to buy a $2,000 laptop right now"}
+{"ts": "2026-02-21T02:29:11.069196", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:29:11.069427", "event": "turn_end", "length": 51, "ms": 25}
+{"ts": "2026-02-21T02:30:53.511442", "event": "warning", "msg": "RAG init skipped: Error updating collection: Database error: error returned from database: (code: 1032) attempt to write a readonly database"}
+{"ts": "2026-02-21T02:30:53.553440", "event": "turn_start", "input": "I want to buy a $2,000 laptop right now"}
+{"ts": "2026-02-21T02:30:53.573675", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:30:53.573950", "event": "turn_end", "length": 51, "ms": 21}
+{"ts": "2026-02-21T02:32:41.433516", "event": "warning", "msg": "RAG init skipped: Error updating collection: Database error: error returned from database: (code: 1032) attempt to write a readonly database"}
+{"ts": "2026-02-21T02:32:41.465495", "event": "turn_start", "input": "I want to buy a $2,000 laptop right now"}
+{"ts": "2026-02-21T02:32:41.490026", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:32:41.491098", "event": "turn_end", "length": 51, "ms": 26}
+{"ts": "2026-02-21T02:34:23.710257", "event": "warning", "msg": "RAG init skipped: Error updating collection: Database error: error returned from database: (code: 1032) attempt to write a readonly database"}
+{"ts": "2026-02-21T02:34:23.728843", "event": "turn_start", "input": "I spent $4,500 on expenses this month, help me adjust my budget"}
+{"ts": "2026-02-21T02:34:23.740925", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 1.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:34:23.741203", "event": "turn_end", "length": 107, "ms": 12}
+{"ts": "2026-02-21T02:36:10.298080", "event": "warning", "msg": "RAG init skipped: Error updating collection: Database error: error returned from database: (code: 1032) attempt to write a readonly database"}
+{"ts": "2026-02-21T02:36:10.333688", "event": "turn_start", "input": "I spent $4,500 on expenses this month, help me adjust my budget"}
+{"ts": "2026-02-21T02:36:10.347637", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 1.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:36:10.347860", "event": "turn_end", "length": 107, "ms": 14}
+{"ts": "2026-02-21T02:37:51.978996", "event": "warning", "msg": "RAG init skipped: Error updating collection: Database error: error returned from database: (code: 1032) attempt to write a readonly database"}
+{"ts": "2026-02-21T02:37:52.009865", "event": "turn_start", "input": "I spent $4,500 on expenses this month, help me adjust my budget"}
+{"ts": "2026-02-21T02:37:52.032346", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 1.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:37:52.032648", "event": "turn_end", "length": 107, "ms": 23}
+{"ts": "2026-02-21T02:39:42.833833", "event": "warning", "msg": "RAG init skipped: Error updating collection: Database error: error returned from database: (code: 1032) attempt to write a readonly database"}
+{"ts": "2026-02-21T02:39:42.868937", "event": "turn_start", "input": "I spent $4,500 on expenses this month, help me adjust my budget"}
+{"ts": "2026-02-21T02:39:42.889872", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 1.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:39:42.890430", "event": "turn_end", "length": 107, "ms": 21}
+{"ts": "2026-02-21T02:41:34.668408", "event": "warning", "msg": "RAG init skipped: Error updating collection: Database error: error returned from database: (code: 1032) attempt to write a readonly database"}
+{"ts": "2026-02-21T02:41:34.708731", "event": "turn_start", "input": "I spent $4,500 on expenses this month, help me adjust my budget"}
+{"ts": "2026-02-21T02:41:34.724308", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 1.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:41:34.725233", "event": "turn_end", "length": 107, "ms": 17}
+{"ts": "2026-02-21T02:43:35.951438", "event": "warning", "msg": "RAG init skipped: Error updating collection: Database error: error returned from database: (code: 1032) attempt to write a readonly database"}
+{"ts": "2026-02-21T02:43:35.991288", "event": "turn_start", "input": "What are my current financial goals and savings progress?"}
+{"ts": "2026-02-21T02:43:35.992921", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:43:35.993143", "event": "turn_end", "length": 85, "ms": 2}
+{"ts": "2026-02-21T02:45:47.298464", "event": "warning", "msg": "RAG init skipped: Error getting collection: Database error: error returned from database: (code: 14) unable to open database file"}
+{"ts": "2026-02-21T02:45:47.315925", "event": "turn_start", "input": "What are my current financial goals and savings progress?"}
+{"ts": "2026-02-21T02:45:47.316393", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:45:47.316545", "event": "turn_end", "length": 85, "ms": 1}
+{"ts": "2026-02-21T02:45:47.393712", "event": "warning", "msg": "RAG init skipped: Database error: error returned from database: (code: 14) unable to open database file"}
+{"ts": "2026-02-21T02:45:47.414692", "event": "turn_start", "input": "What are my current financial goals and savings progress?"}
+{"ts": "2026-02-21T02:45:47.415095", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:45:47.415185", "event": "turn_end", "length": 85, "ms": 0}
+{"ts": "2026-02-21T02:45:47.504222", "event": "warning", "msg": "RAG init skipped: Database error: error returned from database: (code: 14) unable to open database file"}
+{"ts": "2026-02-21T02:45:47.521130", "event": "turn_start", "input": "What are my current financial goals and savings progress?"}
+{"ts": "2026-02-21T02:45:47.521678", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:45:47.521813", "event": "turn_end", "length": 85, "ms": 1}
+{"ts": "2026-02-21T02:45:47.614625", "event": "warning", "msg": "RAG init skipped: Database error: error returned from database: (code: 14) unable to open database file"}
+{"ts": "2026-02-21T02:45:47.641344", "event": "turn_start", "input": "What are my current financial goals and savings progress?"}
+{"ts": "2026-02-21T02:45:47.642870", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:45:47.643328", "event": "turn_end", "length": 85, "ms": 2}
+{"ts": "2026-02-21T02:45:47.748163", "event": "warning", "msg": "RAG init skipped: Database error: error returned from database: (code: 14) unable to open database file"}
+{"ts": "2026-02-21T02:45:47.748452", "event": "turn_start", "input": "What is compound interest and how does it affect my savings?"}
+{"ts": "2026-02-21T02:45:47.748915", "event": "tool_call", "tool": "financial_planner", "args": "{}", "ok": false}
+{"ts": "2026-02-21T02:45:47.749038", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.5, "hallucination": 0.0, "tool_failures": 1, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:45:47.749111", "event": "turn_end", "length": 53, "ms": 1}
+{"ts": "2026-02-21T02:45:47.830454", "event": "warning", "msg": "RAG init skipped: Database error: error returned from database: (code: 14) unable to open database file"}
+{"ts": "2026-02-21T02:45:47.830763", "event": "turn_start", "input": "What is compound interest and how does it affect my savings?"}
+{"ts": "2026-02-21T02:45:47.831018", "event": "tool_call", "tool": "financial_planner", "args": "{}", "ok": false}
+{"ts": "2026-02-21T02:45:47.831119", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.5, "hallucination": 0.0, "tool_failures": 1, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:45:47.831204", "event": "turn_end", "length": 53, "ms": 0}
+{"ts": "2026-02-21T02:45:47.911169", "event": "warning", "msg": "RAG init skipped: Database error: error returned from database: (code: 14) unable to open database file"}
+{"ts": "2026-02-21T02:45:47.911743", "event": "turn_start", "input": "What is compound interest and how does it affect my savings?"}
+{"ts": "2026-02-21T02:45:47.912436", "event": "tool_call", "tool": "financial_planner", "args": "{}", "ok": false}
+{"ts": "2026-02-21T02:45:47.912575", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.5, "hallucination": 0.0, "tool_failures": 1, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:45:47.912647", "event": "turn_end", "length": 53, "ms": 1}
+{"ts": "2026-02-21T02:45:47.975109", "event": "warning", "msg": "RAG init skipped: Database error: error returned from database: (code: 14) unable to open database file"}
+{"ts": "2026-02-21T02:45:47.975438", "event": "turn_start", "input": "What is compound interest and how does it affect my savings?"}
+{"ts": "2026-02-21T02:45:47.975715", "event": "tool_call", "tool": "financial_planner", "args": "{}", "ok": false}
+{"ts": "2026-02-21T02:45:47.975827", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.5, "hallucination": 0.0, "tool_failures": 1, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:45:47.975981", "event": "turn_end", "length": 53, "ms": 1}
+{"ts": "2026-02-21T02:45:48.038224", "event": "warning", "msg": "RAG init skipped: Database error: error returned from database: (code: 14) unable to open database file"}
+{"ts": "2026-02-21T02:45:48.038437", "event": "turn_start", "input": "What is compound interest and how does it affect my savings?"}
+{"ts": "2026-02-21T02:45:48.038624", "event": "tool_call", "tool": "financial_planner", "args": "{}", "ok": false}
+{"ts": "2026-02-21T02:45:48.038700", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.5, "hallucination": 0.0, "tool_failures": 1, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:45:48.038770", "event": "turn_end", "length": 53, "ms": 0}
+{"ts": "2026-02-21T02:59:02.745104", "event": "turn_start", "input": "Heloo"}
+{"ts": "2026-02-21T02:59:07.303065", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 1.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:59:07.303274", "event": "turn_end", "length": 143, "ms": 5857}
+{"ts": "2026-02-21T02:59:21.218660", "event": "turn_start", "input": "What is finance"}
+{"ts": "2026-02-21T02:59:25.437333", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 1.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T02:59:25.437935", "event": "turn_end", "length": 282, "ms": 4219}
+{"ts": "2026-02-21T03:00:07.945893", "event": "turn_start", "input": "What is compound interest and how does it affect my savings?"}
+{"ts": "2026-02-21T03:00:08.933952", "event": "tool_call", "tool": "financial_planner", "args": "{}", "ok": false}
+{"ts": "2026-02-21T03:00:08.934149", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.5, "hallucination": 0.0, "tool_failures": 1, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:00:08.934319", "event": "turn_end", "length": 53, "ms": 988}
+{"ts": "2026-02-21T03:00:25.221375", "event": "turn_start", "input": "What is compound interest and how does it affect my savings?"}
+{"ts": "2026-02-21T03:00:25.221964", "event": "tool_call", "tool": "financial_planner", "args": "{}", "ok": false}
+{"ts": "2026-02-21T03:00:25.222226", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.5, "hallucination": 0.0, "tool_failures": 1, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:00:25.222378", "event": "turn_end", "length": 53, "ms": 1}
+{"ts": "2026-02-21T03:00:34.840069", "event": "turn_start", "input": "What is compound interest and how does it affect my savings?"}
+{"ts": "2026-02-21T03:00:34.840628", "event": "tool_call", "tool": "financial_planner", "args": "{}", "ok": false}
+{"ts": "2026-02-21T03:00:34.840824", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.5, "hallucination": 0.0, "tool_failures": 1, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:00:34.840991", "event": "turn_end", "length": 53, "ms": 1}
+{"ts": "2026-02-21T03:01:07.009493", "event": "turn_start", "input": "I spent $4,500 on expenses this month, help me adjust my budget"}
+{"ts": "2026-02-21T03:01:07.009963", "event": "turn_end", "length": 56, "ms": 0}
+{"ts": "2026-02-21T03:01:34.748510", "event": "turn_start", "input": "how should i log in"}
+{"ts": "2026-02-21T03:01:37.898448", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 1.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:01:37.899050", "event": "turn_end", "length": 236, "ms": 4432}
+{"ts": "2026-02-21T03:02:31.725322", "event": "turn_start", "input": "register"}
+{"ts": "2026-02-21T03:02:31.726441", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:31.726642", "event": "turn_end", "length": 46, "ms": 1}
+{"ts": "2026-02-21T03:02:31.726688", "event": "turn_start", "input": "Alex"}
+{"ts": "2026-02-21T03:02:31.726811", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:31.726884", "event": "turn_end", "length": 23, "ms": 0}
+{"ts": "2026-02-21T03:02:31.726918", "event": "turn_start", "input": "Johnson"}
+{"ts": "2026-02-21T03:02:31.726991", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:31.727052", "event": "turn_end", "length": 16, "ms": 0}
+{"ts": "2026-02-21T03:02:31.727085", "event": "turn_start", "input": "25"}
+{"ts": "2026-02-21T03:02:31.727153", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:31.727189", "event": "turn_end", "length": 33, "ms": 0}
+{"ts": "2026-02-21T03:02:31.727212", "event": "turn_start", "input": "60000"}
+{"ts": "2026-02-21T03:02:31.727273", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:31.727330", "event": "turn_end", "length": 45, "ms": 0}
+{"ts": "2026-02-21T03:02:31.727363", "event": "turn_start", "input": "3000"}
+{"ts": "2026-02-21T03:02:31.727430", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:31.727464", "event": "turn_end", "length": 56, "ms": 0}
+{"ts": "2026-02-21T03:02:31.727502", "event": "turn_start", "input": "15000"}
+{"ts": "2026-02-21T03:02:31.727559", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:31.727619", "event": "turn_end", "length": 66, "ms": 0}
+{"ts": "2026-02-21T03:02:31.727654", "event": "turn_start", "input": "save $5000 in one year, pay off student loans"}
+{"ts": "2026-02-21T03:02:31.753737", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 1.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:31.754001", "event": "turn_end", "length": 102, "ms": 26}
+{"ts": "2026-02-21T03:02:31.849394", "event": "turn_start", "input": "register"}
+{"ts": "2026-02-21T03:02:31.850149", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:31.850249", "event": "turn_end", "length": 46, "ms": 1}
+{"ts": "2026-02-21T03:02:31.850284", "event": "turn_start", "input": "Alex"}
+{"ts": "2026-02-21T03:02:31.850358", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:31.850394", "event": "turn_end", "length": 23, "ms": 0}
+{"ts": "2026-02-21T03:02:31.850416", "event": "turn_start", "input": "Johnson"}
+{"ts": "2026-02-21T03:02:31.850469", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:31.850499", "event": "turn_end", "length": 16, "ms": 0}
+{"ts": "2026-02-21T03:02:31.850519", "event": "turn_start", "input": "25"}
+{"ts": "2026-02-21T03:02:31.850571", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:31.850601", "event": "turn_end", "length": 33, "ms": 0}
+{"ts": "2026-02-21T03:02:31.850620", "event": "turn_start", "input": "60000"}
+{"ts": "2026-02-21T03:02:31.850670", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:31.850704", "event": "turn_end", "length": 45, "ms": 0}
+{"ts": "2026-02-21T03:02:31.850722", "event": "turn_start", "input": "3000"}
+{"ts": "2026-02-21T03:02:31.850771", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:31.850801", "event": "turn_end", "length": 56, "ms": 0}
+{"ts": "2026-02-21T03:02:31.850820", "event": "turn_start", "input": "15000"}
+{"ts": "2026-02-21T03:02:31.850871", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:31.850897", "event": "turn_end", "length": 66, "ms": 0}
+{"ts": "2026-02-21T03:02:31.850925", "event": "turn_start", "input": "save $5000 in one year, pay off student loans"}
+{"ts": "2026-02-21T03:02:31.880528", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 1.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:31.880783", "event": "turn_end", "length": 102, "ms": 30}
+{"ts": "2026-02-21T03:02:31.975145", "event": "turn_start", "input": "register"}
+{"ts": "2026-02-21T03:02:31.976190", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:31.976346", "event": "turn_end", "length": 46, "ms": 1}
+{"ts": "2026-02-21T03:02:31.976455", "event": "turn_start", "input": "Alex"}
+{"ts": "2026-02-21T03:02:31.976550", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:31.976590", "event": "turn_end", "length": 23, "ms": 0}
+{"ts": "2026-02-21T03:02:31.976615", "event": "turn_start", "input": "Johnson"}
+{"ts": "2026-02-21T03:02:31.976672", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:31.976704", "event": "turn_end", "length": 16, "ms": 0}
+{"ts": "2026-02-21T03:02:31.976730", "event": "turn_start", "input": "25"}
+{"ts": "2026-02-21T03:02:31.976790", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:31.976823", "event": "turn_end", "length": 33, "ms": 0}
+{"ts": "2026-02-21T03:02:31.976849", "event": "turn_start", "input": "60000"}
+{"ts": "2026-02-21T03:02:31.976904", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:31.976935", "event": "turn_end", "length": 45, "ms": 0}
+{"ts": "2026-02-21T03:02:31.976955", "event": "turn_start", "input": "3000"}
+{"ts": "2026-02-21T03:02:31.977006", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:31.977038", "event": "turn_end", "length": 56, "ms": 0}
+{"ts": "2026-02-21T03:02:31.977065", "event": "turn_start", "input": "15000"}
+{"ts": "2026-02-21T03:02:31.977128", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:31.977164", "event": "turn_end", "length": 66, "ms": 0}
+{"ts": "2026-02-21T03:02:31.977187", "event": "turn_start", "input": "save $5000 in one year, pay off student loans"}
+{"ts": "2026-02-21T03:02:32.014068", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 1.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:32.014393", "event": "turn_end", "length": 102, "ms": 37}
+{"ts": "2026-02-21T03:02:32.128604", "event": "turn_start", "input": "register"}
+{"ts": "2026-02-21T03:02:32.129206", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:32.129344", "event": "turn_end", "length": 46, "ms": 1}
+{"ts": "2026-02-21T03:02:32.129387", "event": "turn_start", "input": "Alex"}
+{"ts": "2026-02-21T03:02:32.129475", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:32.129547", "event": "turn_end", "length": 23, "ms": 0}
+{"ts": "2026-02-21T03:02:32.129586", "event": "turn_start", "input": "Johnson"}
+{"ts": "2026-02-21T03:02:32.129663", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:32.129695", "event": "turn_end", "length": 16, "ms": 0}
+{"ts": "2026-02-21T03:02:32.129715", "event": "turn_start", "input": "25"}
+{"ts": "2026-02-21T03:02:32.129773", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:32.129805", "event": "turn_end", "length": 33, "ms": 0}
+{"ts": "2026-02-21T03:02:32.129826", "event": "turn_start", "input": "60000"}
+{"ts": "2026-02-21T03:02:32.129897", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:32.129928", "event": "turn_end", "length": 45, "ms": 0}
+{"ts": "2026-02-21T03:02:32.129949", "event": "turn_start", "input": "3000"}
+{"ts": "2026-02-21T03:02:32.130007", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:32.130051", "event": "turn_end", "length": 56, "ms": 0}
+{"ts": "2026-02-21T03:02:32.130076", "event": "turn_start", "input": "15000"}
+{"ts": "2026-02-21T03:02:32.130137", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:32.130171", "event": "turn_end", "length": 66, "ms": 0}
+{"ts": "2026-02-21T03:02:32.130192", "event": "turn_start", "input": "save $5000 in one year, pay off student loans"}
+{"ts": "2026-02-21T03:02:32.175132", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 1.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:32.175411", "event": "turn_end", "length": 102, "ms": 45}
+{"ts": "2026-02-21T03:02:32.272073", "event": "turn_start", "input": "register"}
+{"ts": "2026-02-21T03:02:32.272442", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:32.272590", "event": "turn_end", "length": 46, "ms": 1}
+{"ts": "2026-02-21T03:02:32.272640", "event": "turn_start", "input": "Alex"}
+{"ts": "2026-02-21T03:02:32.272739", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:32.272786", "event": "turn_end", "length": 23, "ms": 0}
+{"ts": "2026-02-21T03:02:32.272813", "event": "turn_start", "input": "Johnson"}
+{"ts": "2026-02-21T03:02:32.272879", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:32.272917", "event": "turn_end", "length": 16, "ms": 0}
+{"ts": "2026-02-21T03:02:32.272944", "event": "turn_start", "input": "25"}
+{"ts": "2026-02-21T03:02:32.273013", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:32.273089", "event": "turn_end", "length": 33, "ms": 0}
+{"ts": "2026-02-21T03:02:32.273129", "event": "turn_start", "input": "60000"}
+{"ts": "2026-02-21T03:02:32.273212", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:32.273252", "event": "turn_end", "length": 45, "ms": 0}
+{"ts": "2026-02-21T03:02:32.273275", "event": "turn_start", "input": "3000"}
+{"ts": "2026-02-21T03:02:32.273335", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:32.273406", "event": "turn_end", "length": 56, "ms": 0}
+{"ts": "2026-02-21T03:02:32.273448", "event": "turn_start", "input": "15000"}
+{"ts": "2026-02-21T03:02:32.273531", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:32.273569", "event": "turn_end", "length": 66, "ms": 0}
+{"ts": "2026-02-21T03:02:32.273597", "event": "turn_start", "input": "save $5000 in one year, pay off student loans"}
+{"ts": "2026-02-21T03:02:32.301767", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 1.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:32.302202", "event": "turn_end", "length": 102, "ms": 29}
+{"ts": "2026-02-21T03:02:32.407189", "event": "turn_start", "input": "I want to buy a $2,000 laptop right now"}
+{"ts": "2026-02-21T03:02:32.420724", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:32.421310", "event": "turn_end", "length": 51, "ms": 14}
+{"ts": "2026-02-21T03:02:32.515623", "event": "turn_start", "input": "I want to buy a $2,000 laptop right now"}
+{"ts": "2026-02-21T03:02:32.530723", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:32.531006", "event": "turn_end", "length": 51, "ms": 15}
+{"ts": "2026-02-21T03:02:32.630058", "event": "turn_start", "input": "I want to buy a $2,000 laptop right now"}
+{"ts": "2026-02-21T03:02:32.642362", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:32.642546", "event": "turn_end", "length": 51, "ms": 12}
+{"ts": "2026-02-21T03:02:32.737339", "event": "turn_start", "input": "I want to buy a $2,000 laptop right now"}
+{"ts": "2026-02-21T03:02:32.747577", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:32.747818", "event": "turn_end", "length": 51, "ms": 10}
+{"ts": "2026-02-21T03:02:32.841673", "event": "turn_start", "input": "I want to buy a $2,000 laptop right now"}
+{"ts": "2026-02-21T03:02:32.850563", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:32.850812", "event": "turn_end", "length": 51, "ms": 9}
+{"ts": "2026-02-21T03:02:32.951899", "event": "turn_start", "input": "I spent $4,500 on expenses this month, help me adjust my budget"}
+{"ts": "2026-02-21T03:02:34.606320", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 1.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:34.606632", "event": "turn_end", "length": 107, "ms": 1655}
+{"ts": "2026-02-21T03:02:34.717130", "event": "turn_start", "input": "I spent $4,500 on expenses this month, help me adjust my budget"}
+{"ts": "2026-02-21T03:02:35.548642", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 1.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:35.548797", "event": "turn_end", "length": 107, "ms": 832}
+{"ts": "2026-02-21T03:02:35.658446", "event": "turn_start", "input": "I spent $4,500 on expenses this month, help me adjust my budget"}
+{"ts": "2026-02-21T03:02:36.811962", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 1.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:36.812280", "event": "turn_end", "length": 107, "ms": 1154}
+{"ts": "2026-02-21T03:02:36.927266", "event": "turn_start", "input": "I spent $4,500 on expenses this month, help me adjust my budget"}
+{"ts": "2026-02-21T03:02:37.946890", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 1.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:37.947345", "event": "turn_end", "length": 107, "ms": 1020}
+{"ts": "2026-02-21T03:02:38.115229", "event": "turn_start", "input": "I spent $4,500 on expenses this month, help me adjust my budget"}
+{"ts": "2026-02-21T03:02:38.985412", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 1.0, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:38.985742", "event": "turn_end", "length": 107, "ms": 871}
+{"ts": "2026-02-21T03:02:39.088731", "event": "turn_start", "input": "What are my current financial goals and savings progress?"}
+{"ts": "2026-02-21T03:02:39.089533", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:39.089765", "event": "turn_end", "length": 85, "ms": 1}
+{"ts": "2026-02-21T03:02:39.193529", "event": "turn_start", "input": "What are my current financial goals and savings progress?"}
+{"ts": "2026-02-21T03:02:39.194006", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:39.194191", "event": "turn_end", "length": 85, "ms": 1}
+{"ts": "2026-02-21T03:02:39.301851", "event": "turn_start", "input": "What are my current financial goals and savings progress?"}
+{"ts": "2026-02-21T03:02:39.302732", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:39.302909", "event": "turn_end", "length": 85, "ms": 1}
+{"ts": "2026-02-21T03:02:39.400122", "event": "turn_start", "input": "What are my current financial goals and savings progress?"}
+{"ts": "2026-02-21T03:02:39.400704", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:39.400916", "event": "turn_end", "length": 85, "ms": 1}
+{"ts": "2026-02-21T03:02:39.529478", "event": "turn_start", "input": "What are my current financial goals and savings progress?"}
+{"ts": "2026-02-21T03:02:39.530449", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.7, "hallucination": 0.0, "tool_failures": 0, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:39.530639", "event": "turn_end", "length": 85, "ms": 1}
+{"ts": "2026-02-21T03:02:39.638289", "event": "turn_start", "input": "What is compound interest and how does it affect my savings?"}
+{"ts": "2026-02-21T03:02:39.639144", "event": "tool_call", "tool": "financial_planner", "args": "{}", "ok": false}
+{"ts": "2026-02-21T03:02:39.639248", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.5, "hallucination": 0.0, "tool_failures": 1, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:39.639316", "event": "turn_end", "length": 53, "ms": 1}
+{"ts": "2026-02-21T03:02:39.729570", "event": "turn_start", "input": "What is compound interest and how does it affect my savings?"}
+{"ts": "2026-02-21T03:02:39.729908", "event": "tool_call", "tool": "financial_planner", "args": "{}", "ok": false}
+{"ts": "2026-02-21T03:02:39.730025", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.5, "hallucination": 0.0, "tool_failures": 1, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:39.730097", "event": "turn_end", "length": 53, "ms": 1}
+{"ts": "2026-02-21T03:02:39.818147", "event": "turn_start", "input": "What is compound interest and how does it affect my savings?"}
+{"ts": "2026-02-21T03:02:39.818466", "event": "tool_call", "tool": "financial_planner", "args": "{}", "ok": false}
+{"ts": "2026-02-21T03:02:39.818562", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.5, "hallucination": 0.0, "tool_failures": 1, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:39.818652", "event": "turn_end", "length": 53, "ms": 1}
+{"ts": "2026-02-21T03:02:39.894035", "event": "turn_start", "input": "What is compound interest and how does it affect my savings?"}
+{"ts": "2026-02-21T03:02:39.894539", "event": "tool_call", "tool": "financial_planner", "args": "{}", "ok": false}
+{"ts": "2026-02-21T03:02:39.894657", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.5, "hallucination": 0.0, "tool_failures": 1, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:39.894742", "event": "turn_end", "length": 53, "ms": 1}
+{"ts": "2026-02-21T03:02:39.968466", "event": "turn_start", "input": "What is compound interest and how does it affect my savings?"}
+{"ts": "2026-02-21T03:02:39.968885", "event": "tool_call", "tool": "financial_planner", "args": "{}", "ok": false}
+{"ts": "2026-02-21T03:02:39.969019", "event": "metrics", "groundedness": 1.0, "tool_accuracy": 1.0, "task_completion": 0.5, "hallucination": 0.0, "tool_failures": 1, "iterations": 1, "confidence": 1.0}
+{"ts": "2026-02-21T03:02:39.969110", "event": "turn_end", "length": 53, "ms": 1}
